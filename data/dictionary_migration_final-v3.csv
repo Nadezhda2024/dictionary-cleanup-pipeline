@@ -1,0 +1,206 @@
+﻿id,ru,old_category,new_category,old_pos,new_pos,action,new_ru,tags,new_prio,hidden,reason
+verbs_collective,глаголы,actions,,v,,delete,,,,,Аудит + Логопед: служебная запись
+asparagus,спаржа,food,food,n,,hide,,,3,true,Логопед: исключить из базового словаря
+minced_meat,фарш,food,food,n,,hide,,,3,true,Логопед: исключить из базового словаря
+another,другой ещё,prepositions_quantity,,adj,,update,другой,,,,Аудит: убрать дублирующий вариант в переводе
+autumn,осень,time,,adv,n,update,,,,,Аудит: существительное вместо наречия
+colour,цвет,colors,,adj,n,update,,,,,Аудит: существительное вместо прилагательного
+haircut,стрижка,actions,health_routines,v,n,update,,,,,Аудит: существительное и перенос в Гигиену и режим
+minute,минута,time,,adv,n,update,,,,,Аудит: существительное вместо наречия
+noisy,шумно,descriptors,,adj,adv,update,,,,,Аудит: наречие вместо прилагательного
+oval,овальный,numbers_shapes,,n,adj,update,,,,,Аудит: прилагательное вместо существительного
+spring,весна,time,,adv,n,update,,,,,Аудит: существительное вместо наречия
+summer,лето,time,,adv,n,update,,,,,Аудит: существительное вместо наречия
+to_communicate,общаться,social,,interj,v,update,,,,,Аудит: глагол вместо междометия
+to_dust,пыль,actions,,v,,update,вытирать пыль,,,,Аудит: уточнение перевода под глагол действия в Действиях
+to_polish_nails,маникюр,actions,,v,n,update,,,,,Аудит: исправление части речи на сущ.
+winter,зима,time,,adv,n,update,,,,,Аудит: существительное вместо наречия
+mend,чинить,descriptors,actions,adj,v,update,,,,,Аудит: глагол и Действия
+thirsty,хочу пить,feelings,actions,adj,v,update,,,,,Аудит: действие/глагол вместо прилагательного
+to_ask,спрашивать,social,actions,interj,v,update,,,,,Аудит: глагол вместо междометия
+to_bite,кусать,food,actions,n,v,update,,,,,Аудит: глагол и Действия
+to_call_out,звать,social,actions,interj,v,update,,,,,Аудит: глагол вместо междометия
+to_chew,жевать,food,actions,n,v,update,,,,,Аудит: глагол и Действия
+to_dial,набирать,household,actions,n,v,update,,,,,Аудит: глагол и Действия
+to_drip,капать,descriptors,actions,adj,v,update,,,,,Аудит: глагол и Действия
+to_drive,водить,transport,actions,n,v,update,,,,,Аудит: глагол и Действия
+to_hear,слышать,body,actions,n,v,update,,,,,Аудит: глагол и Действия
+to_nod,кивать,social,actions,interj,v,update,,,,,Аудит: глагол вместо междометия
+to_order,заказать,social,actions,interj,v,update,,,,,Аудит: глагол вместо междометия
+to_read_book,читать книгу,social,actions,interj,v,update,,,,,Аудит: действие и глагол
+to_share,делиться,prepositions_quantity,actions,adv,v,update,,,,,Аудит: глагол и Действия
+to_sign,подавать знак,social,actions,interj,v,update,,,,,Аудит: глагол вместо междометия
+to_taste,пробовать,food,actions,n,v,update,,,,,Аудит: глагол и Действия
+to_vomit,рвать,health,actions,n,v,update,,,,,Аудит: глагол вместо существительного
+to_write,написать,social,actions,interj,v,update,,,,,Аудит: глагол вместо междометия
+bear,медведь,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+cat,кошка,animals,animals,n,,update,,domestic,,,Логопед: тег домашние
+cow,корова,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+deer,олень,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+dog,собака,animals,animals,n,,update,,domestic,,,Логопед: тег домашние
+donkey,осёл,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+elephant,слон,animals,animals,n,,update,,"wild,africa",,,Логопед: дикие/Африка
+fox,лиса,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+giraffe,жираф,animals,animals,n,,update,,"wild,africa",,,Логопед: дикие/Африка
+goat,коза,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+hamster,хомяк,animals,animals,n,,update,,domestic,,,Логопед: тег домашние
+hare,заяц,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+hedgehog,ёжик,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+hippo,бегемот,animals,animals,n,,update,,"wild,africa",,,Логопед: дикие/Африка
+horse,лошадь,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+lion,лев,animals,animals,n,,update,,"wild,africa",,,Логопед: дикие/Африка
+pig,свинья,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+rabbit,кролик,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+rhino,носорог,animals,animals,n,,update,,"wild,africa",,,Логопед: дикие/Африка
+sheep,овца,animals,animals,n,,update,,"domestic,farm",,,Логопед: тег домашние
+squirrel,белка,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+wolf,волк,animals,animals,n,,update,,"wild,forest",,,Логопед: дикие/лес
+zebra,зебра,animals,animals,n,,update,,"wild,africa",,,Логопед: дикие/Африка
+bird,птица,animals,birds,n,,update,,,,,Логопед: выделение птиц
+chicken,курица,animals,birds,n,,update,,"domestic,farm",,,Логопед: домашние птицы отдельно
+dove,голубь,animals,birds,n,,update,,wild,,,Логопед: выделение птиц
+duck,утка,animals,birds,n,,update,,"domestic,farm",,,Логопед: домашние птицы отдельно
+goose,гусь,animals,birds,n,,update,,"domestic,farm",,,Логопед: домашние птицы отдельно
+ostrich,страус,animals,birds,n,,update,,"wild,africa",,,Логопед: выделение птиц
+owl,сова,animals,birds,n,,update,,"wild,forest",,,Логопед: выделение птиц
+peacock,павлин,animals,birds,n,,update,,wild,,,Логопед: выделение птиц
+rooster,петух,animals,birds,n,,update,,"domestic,farm",,,Логопед: домашние птицы отдельно
+seagull,чайка,animals,birds,n,,update,,wild,,,Логопед: выделение птиц
+swan,лебедь,animals,birds,n,,update,,wild,,,Логопед: выделение птиц
+stubble,щетина,descriptors,body,adj,n,update,,,,,Аудит: существительное вместо прилагательного
+tattoo,тату,descriptors,body,adj,n,update,,,,,Аудит: существительное вместо прилагательного
+closed,замкнутый,prepositions_quantity,descriptors,adv,adj,update,,,,,Аудит: прилагательное и Признаки
+cloudy,облачно,outside,descriptors,n,adv,update,,,,,Аудит: наречие/погода вместо существительного
+curly,вьющийся,numbers_shapes,descriptors,n,adj,update,,,,,Аудит: прилагательное и Признаки
+high,высокая,prepositions_quantity,descriptors,adv,adj,update,,,,,Аудит: прилагательное и Признаки
+long,длинный,prepositions_quantity,descriptors,adv,adj,update,,,,,Аудит: прилагательное и Признаки
+salty,соленый,food,descriptors,n,adj,update,,,,,Аудит: прилагательное и Признаки
+shallow,мелкий,prepositions_quantity,descriptors,adv,adj,update,,,,,Аудит: прилагательное и Признаки
+sour,кислый,food,descriptors,n,adj,update,,,,,Аудит: прилагательное и Признаки
+spicy,острый,food,descriptors,n,adj,update,,,,,Аудит: прилагательное и Признаки
+yummy,вкусно,food,descriptors,n,adv,update,,,,,Аудит: наречие/признак вместо существительного
+cake,торт,food,desserts,n,,update,,,,,Логопед: выделение десертов
+cake_slice,кусочек торта,food,desserts,n,,update,,,,,Логопед: выделение десертов
+candy,конфета,food,desserts,n,,update,,,,,Логопед: выделение десертов
+candy_cane,леденец,food,desserts,n,,update,,,,,Логопед: выделение десертов
+chocolate,шоколад,food,desserts,n,,update,,,,,Логопед: выделение десертов
+chocolate_chip_biscuit,шоколадное печенье,food,desserts,n,,update,,,,,Логопед: выделение десертов
+cookie,печенье,food,desserts,n,,update,,,,,Логопед: выделение десертов
+cream,крем,food,desserts,n,,update,,,,,Логопед: выделение десертов
+croissant,круассан,food,desserts,n,,update,,,,,Логопед: выделение десертов
+dessert,десерт,food,desserts,n,,update,,,,,Логопед: выделение десертов
+ice_cream,мороженое,food,desserts,n,,update,,,,,Логопед: выделение десертов
+jelly,желе,food,desserts,n,,update,,,,,Логопед: выделение десертов
+jelly_beans,мармелад,food,desserts,n,,update,,,,,Логопед: выделение десертов
+marshmallows,зефир,food,desserts,n,,update,,,,,Логопед: выделение десертов
+meringues,безе,food,desserts,n,,update,,,,,Логопед: выделение десертов
+pie,пирог,food,desserts,n,,update,,,,,Логопед: выделение десертов
+swiss_roll,рулет,food,desserts,n,,update,,,,,Логопед: выделение десертов
+wafer,вафля,food,desserts,n,,update,,,,,Логопед: выделение десертов
+apple_juice,яблочный сок,food,drinks,n,,update,,,,,Логопед: выделение напитков
+coffee,кофе,food,drinks,n,,update,,,,,Логопед: выделение напитков
+cranberry_juice,клюквенный сок,food,drinks,n,,update,,,,,Логопед: выделение напитков
+juice,сок,food,drinks,n,,update,,,,,Логопед: выделение напитков
+lemonade,лимонад,food,drinks,n,,update,,,,,Логопед: выделение напитков
+milk,молоко,food,drinks,n,,update,,,,,Логопед: выделение напитков
+pineapple_juice,ананасовый сок,food,drinks,n,,update,,,,,Логопед: выделение напитков
+tea,чай,food,drinks,n,,update,,,,,Логопед: выделение напитков
+tomato_juice,томатный сок,food,drinks,n,,update,,,,,Логопед: выделение напитков
+water,вода,food,drinks,n,,update,,,,,Логопед: выделение напитков
+beanbag,кресло-мешок,toys_games,furniture,n,,update,,,,,Аудит + Логопед: перенос в Мебель
+cap,кепка,clothes,headwear,n,,update,,summer_clothing,,,Логопед: выделение головных уборов
+crown,корона,clothes,headwear,n,,update,,,,,Логопед: выделение головных уборов
+hard_hat,каска,clothes,headwear,n,,update,,,,,Логопед: выделение головных уборов
+hat,шляпа,clothes,headwear,n,,update,,,,,Логопед: выделение головных уборов
+helmet,шлем,clothes,headwear,n,,update,,,,,Логопед: выделение головных уборов
+visor,козырёк,clothes,headwear,n,,update,,summer_clothing,,,Логопед: выделение головных уборов
+surgery_health_centre,хирургический центр,places,health,n,,update,больница,,,,Аудит: перенос в Здоровье и упрощение
+deodorant,дезодорант,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+diaper,подгузник,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+sanitary_towel,прокладка,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+shampoo,шампунь,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+soap,мыло,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+tissues,гигиенические салфетки,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+toilet_paper,туалетная бумага,household,health_routines,n,,update,,,,,Аудит + Логопед: перенос в Гигиену
+toothbrush,зубная щётка,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+toothpaste,зубная паста,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+towel,полотенце,household,health_routines,n,,update,,,,,Логопед: перенос в Гигиену
+napkin,салфетка,dishes,household,n,,update,,,,,Логопед: перенос в Быт
+paper_towel,бумажное полотенце,dishes,household,n,,update,,,,,Аудит + Логопед: перенос в Быт
+sponge,губка,dishes,household,n,,update,,,,,Логопед: перенос в Быт
+tablecloth,скатерть,food,household,n,,update,,,,,Логопед: перенос в Быт
+ant,муравей,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+bee,пчела,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+beetle,жук,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+butterfly,бабочка,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+fly,муха,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+moth,мотылёк,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+spider,паук,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+wasp,оса,animals,insects,n,,update,,,,,Логопед: выделение насекомых
+fire,огонь,descriptors,outside,adj,n,update,,,,,Аудит: существительное вместо прилагательного
+flame,пламя,descriptors,outside,adj,n,update,,,,,Аудит: существительное вместо прилагательного
+palm_tree,пальмовое дерево,places,outside,n,,update,,,,,Аудит + Логопед: перенос в На улице
+me,я,family,pronouns_questions,pron,,update,,,,,Аудит + Логопед: местоимение
+we,мы,family,pronouns_questions,pron,,update,,,,,Аудит + Логопед: местоимение
+you,ты,family,pronouns_questions,pron,,update,,,,,Аудит + Логопед: местоимение
+technology,технологии,household,school,n,,update,,,,,Аудит: перенос из Быта
+boots,сапоги,clothes,shoes,n,,update,,winter_clothing,,,Логопед: выделение обуви
+sandals,сандалии,clothes,shoes,n,,update,,summer_clothing,,,Логопед: выделение обуви
+shoes,туфли,clothes,shoes,n,,update,,,,,Логопед: выделение обуви
+slippers,тапочки,clothes,shoes,n,,update,,,,,Логопед: выделение обуви
+trainers,кроссовки,clothes,shoes,n,,update,,,,,Логопед: выделение обуви
+goodbye,пока,feelings,social,interj,,update,,,,,Логопед: перенос в Общение
+hello,привет,feelings,social,interj,,update,,,,,Логопед: перенос в Общение
+please,пожалуйста,feelings,social,interj,,update,,,,,Логопед: перенос в Общение
+sorry,извини,feelings,social,interj,,update,,,,,Логопед: перенос в Общение
+thanks,спасибо,feelings,social,interj,,update,,,,,Логопед: перенос в Общение
+judo_belt,пояс дзюдо,clothes,sport,n,,update,,,,,Аудит: спортинвентарь в Спорт
+baby_bottle,бутылочка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+bottle,бутылка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+bowl,миска,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+cup,чашка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+cutting_board,разделочная доска,dishes,tableware,n,,update,,,,,Аудит + Логопед: перенос в Посуду
+dishes,посуда,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+fork,вилка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+frying_pan,сковорода,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+glass,стакан,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+grater,тёрка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+jar,банка,dishes,tableware,n,,update,,,,,Аудит + Логопед: перенос в Посуду
+jug,кувшин,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+kettle,чайник,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+knife,нож,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+lid,крышка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+mixer,миксер,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+plate,тарелка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+pot,кастрюля,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+rolling_pin,скалка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+saucer,блюдце,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+scales,весы,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+scoop,совок,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+sieve,сито,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+sippy_cup,поильник,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+spoon,ложка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+straw,соломинка,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+teapot,заварочный чайник,dishes,tableware,n,,update,,,,,Аудит + Логопед: перенос в Посуду
+teaspoon,чайная ложка,dishes,tableware,n,,update,,,,,Аудит + Логопед: перенос в Посуду
+timer,таймер,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+toaster,тостер,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+tongs,щипцы,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+tray,поднос,dishes,tableware,n,,update,,,,,Логопед: выделение посуды
+birthday,день рождения,toys_games,time,n,,update,,,,,Аудит: перенос из Игрушек во Время/События
+headache,болит голова,health_routines,,v,phrase,update,,,,,Аудит + ТЗ: целая фраза размечается как phrase
+stomachache,болит живот,health_routines,,v,phrase,update,,,,,Аудит + ТЗ: целая фраза размечается как phrase
+toilet_go,хочу в туалет,health_routines,,v,phrase,update,,,,,Аудит + ТЗ: целая фраза размечается как phrase
+one_hour,один час,time,,adv,n,update,,,,,Аудит + ТЗ: разметка словосочетания по главному слову (час)
+neutral_face,нейтральное лицо,feelings,,adj,n,update,,,,,Аудит + ТЗ: разметка словосочетания по главному слову (лицо)
+clothes_neat,аккуратная одежда,descriptors,,adj,n,update,,,,,Аудит + ТЗ: разметка словосочетания по главному слову (одежда)
+police,полиция,people,places,n,,update,,,,,Аудит: проверка картинки (здание участка) -> перенос в Места
+wheelchair,инвалидная коляска,transport,health,n,,update,,,,,Логопед: перенос в Здоровье
+lorry,грузовой автомобиль,transport,transport,n,,update,грузовик,,,,Логопед: упрощение подписи для детей
+sensory_room,сенсорная комната,places,places,n,,hide,,,3,true,Логопед: исключить из базового словаря
+it_room,комната it,places,places,n,,hide,,,3,true,Логопед: исключить из базового словаря
+underground_sign,знак метро,transport,transport,n,,hide,,,3,true,Логопед: исключить из базового словаря
+done,всё,feelings,feelings,adv,,hide,,,3,true,Логопед: исключить из базового словаря
+how,как,pronouns_questions,pronouns_questions,adv,,hide,,,3,true,Логопед: исключить из базового словаря
+need,нужно,basic_verbs,basic_verbs,v,,hide,,,3,true,Логопед: исключить из базового словаря
+stop,стоп,basic_verbs,basic_verbs,v,,hide,,,3,true,Логопед: исключить из базового словаря

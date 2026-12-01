@@ -1,0 +1,9 @@
+pandas
+openpyxl
+sentence-transformers
+pymorphy3
+jupyter
+pyarrow
+matplotlib
+seaborn
+python-calamine

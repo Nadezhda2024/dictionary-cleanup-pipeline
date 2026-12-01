@@ -1,0 +1,63 @@
+id,Перевод (ru),Категория,Часть речи,is_heuristic,is_embedding,n_methods,Методы,is_llm,Приоритет
+verbs_collective,глаголы,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+birthday,день рождения,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+another,другой ещё,Предлоги и количество,прил.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+beanbag,кресло-мешок,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+to_polish_nails,маникюр,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+palm_tree,пальмовое дерево,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+technology,технологии,Быт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+surgery_health_centre,хирургический центр,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+thirsty,хочу пить,Чувства,прил.,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+to_read_book,читать книгу,Общение,междометие,True,True,3,Эвристика + Эмбеддинг + LLM,True,🔴
+jar,банка,Блюда,сущ.,False,True,2,Эмбеддинг + LLM,True,🟠
+paper_towel,бумажное полотенце,Блюда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+spring,весна,Время,нареч.,True,False,2,Эвристика + LLM,True,🟠
+yummy,вкусно,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+to_drive,водить,Транспорт,сущ.,True,False,2,Эвристика + LLM,True,🟠
+high,высокая,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True,🟠
+curly,вьющийся,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True,🟠
+to_share,делиться,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True,🟠
+long,длинный,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True,🟠
+to_chew,жевать,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+teapot,заварочный чайник,Блюда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+closed,замкнутый,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True,🟠
+to_call_out,звать,Общение,междометие,True,False,2,Эвристика + LLM,True,🟠
+winter,зима,Время,нареч.,True,False,2,Эвристика + LLM,True,🟠
+to_drip,капать,Признаки,прил.,True,False,2,Эвристика + LLM,True,🟠
+sour,кислый,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+to_bite,кусать,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+summer,лето,Время,нареч.,True,False,2,Эвристика + LLM,True,🟠
+shallow,мелкий,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True,🟠
+minute,минута,Время,нареч.,True,False,2,Эвристика + LLM,True,🟠
+we,мы,Семья,мест.,True,False,2,Эвристика + LLM,True,🟠
+to_dial,набирать,Быт,сущ.,True,False,2,Эвристика + LLM,True,🟠
+oval,овальный,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True,🟠
+fire,огонь,Признаки,прил.,True,False,2,Эвристика + LLM,True,🟠
+spicy,острый,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+flame,пламя,Признаки,прил.,True,False,2,Эвристика + LLM,True,🟠
+police,полиция,Люди,сущ.,False,True,2,Эмбеддинг + LLM,True,🟠
+judo_belt,пояс дзюдо,Одежда,сущ.,False,True,2,Эмбеддинг + LLM,True,🟠
+to_taste,пробовать,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+to_dust,пыль,Действия,глагол,True,False,2,Эвристика + LLM,True,🟠
+cutting_board,разделочная доска,Блюда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+to_vomit,рвать,Здоровье,сущ.,True,False,2,Эвристика + LLM,True,🟠
+to_hear,слышать,Тело,сущ.,True,False,2,Эвристика + LLM,True,🟠
+salty,соленый,Еда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+haircut,стрижка,Действия,глагол,True,False,2,Эвристика + LLM,True,🟠
+tattoo,тату,Признаки,прил.,True,False,2,Эвристика + LLM,True,🟠
+toilet_paper,туалетная бумага,Быт,сущ.,True,False,2,Эвристика + LLM,True,🟠
+you,ты,Семья,мест.,True,False,2,Эвристика + LLM,True,🟠
+colour,цвет,Цвета,прил.,True,False,2,Эвристика + LLM,True,🟠
+teaspoon,чайная ложка,Блюда,сущ.,True,False,2,Эвристика + LLM,True,🟠
+mend,чинить,Признаки,прил.,True,False,2,Эвристика + LLM,True,🟠
+stubble,щетина,Признаки,прил.,True,False,2,Эвристика + LLM,True,🟠
+me,я,Семья,мест.,True,False,2,Эвристика + LLM,True,🟠
+to_order,заказать,Общение,междометие,True,False,1,Эвристика,False,🟡
+to_nod,кивать,Общение,междометие,True,False,1,Эвристика,False,🟡
+to_write,написать,Общение,междометие,True,False,1,Эвристика,False,🟡
+cloudy,облачно,На улице,сущ.,True,False,1,Эвристика,False,🟡
+to_communicate,общаться,Общение,междометие,True,False,1,Эвристика,False,🟡
+autumn,осень,Время,нареч.,True,False,1,Эвристика,False,🟡
+to_sign,подавать знак,Общение,междометие,True,False,1,Эвристика,False,🟡
+to_ask,спрашивать,Общение,междометие,True,False,1,Эвристика,False,🟡
+noisy,шумно,Признаки,прил.,True,False,1,Эвристика,False,🟡

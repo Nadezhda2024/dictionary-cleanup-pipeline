@@ -1,0 +1,197 @@
+﻿id,Перевод (ru),Категория,Часть речи,is_heuristic,is_embedding,n_methods,Методы,is_llm
+clothes_neat,аккуратная одежда,Признаки,прил.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+headache,болит голова,Гигиена и режим,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+kite,воздушный змей,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+tissues,гигиенические салфетки,Быт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+verbs_collective,глаголы,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+lorry,грузовой автомобиль,Транспорт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+birthday,день рождения,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+another,другой ещё,Предлоги и количество,прил.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+closed_shop,закрытый магазин,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+electric_charger,зарядное устройство,Быт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+play_area,игровая площадка,На улице,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+toy_car,игрушечная машина,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+wheelchair,инвалидная коляска,Транспорт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+oxygen_mask,кислородная маска,Здоровье,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+colouring_book,книжка-раскраска,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+beanbag,кресло-мешок,Игрушки и игры,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+to_polish_nails,маникюр,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+to_wash_face,мыть лицо,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+to_clean_window,мыть окно,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+wash_hands,мыть руки,Гигиена и режим,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+neutral_face,нейтральное лицо,Чувства,прил.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+single_bed,односпальная кровать,Мебель,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+open_shop,открытый магазин,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+toe,палец ноги,Тело,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+palm_tree,пальмовое дерево,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+to_bathe,принимать ванну,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+sensory_room,сенсорная комната,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+ambulance,скорая помощь,Транспорт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+sunglasses,солнцезащитные очки,Одежда,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+washing_machine,стиральная машина,Быт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+technology,технологии,Быт,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+surgery_health_centre,хирургический центр,Места,сущ.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+thirsty,хочу пить,Чувства,прил.,True,True,3,Эвристика + Эмбеддинг + LLM,True
+brush_teeth,чистить зубы,Действия,глагол,True,True,3,Эвристика + Эмбеддинг + LLM,True
+to_read_book,читать книгу,Общение,междометие,True,True,3,Эвристика + Эмбеддинг + LLM,True
+pineapple_juice,ананасовый сок,Еда,сущ.,True,False,2,Эвристика + LLM,True
+bank,банк,Быт,сущ.,False,True,2,Эмбеддинг + LLM,True
+jar,банка,Блюда,сущ.,False,True,2,Эмбеддинг + LLM,True
+snd_beep,би-бип,Звуки,междометие,True,False,2,Эвристика + LLM,True
+stomachache,болит живот,Гигиена и режим,глагол,True,False,2,Эвристика + LLM,True
+paper_towel,бумажное полотенце,Блюда,сущ.,True,False,2,Эвристика + LLM,True
+in,в,Предлоги и количество,предлог,True,False,2,Эвристика + LLM,True
+correct,верно,Признаки,прил.,True,False,2,Эвристика + LLM,True
+top,верх,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+spring,весна,Время,нареч.,True,False,2,Эвристика + LLM,True
+yummy,вкусно,Еда,сущ.,True,False,2,Эвристика + LLM,True
+taxi_driver,водитель такси,Люди,сущ.,True,True,2,Эвристика + Эмбеддинг,False
+to_drive,водить,Транспорт,сущ.,True,False,2,Эвристика + LLM,True
+hot_air_balloon,воздушный шар,Транспорт,сущ.,True,False,2,Эвристика + LLM,True
+around,вокруг,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+all,все,Предлоги и количество,мест.,True,False,2,Эвристика + LLM,True
+done,всё,Чувства,нареч.,True,False,2,Эвристика + LLM,True
+second,второй,Время,нареч.,True,False,2,Эвристика + LLM,True
+high,высокая,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+weekend,выходные,Время,нареч.,True,False,2,Эвристика + LLM,True
+curly,вьющийся,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True
+snd_woof,гав-гав,Звуки,междометие,True,False,2,Эвристика + LLM,True
+yes,да,Чувства,междометие,True,False,2,Эвристика + LLM,True
+to_share,делиться,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+long,длинный,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+before,до,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+to_chew,жевать,Еда,сущ.,True,False,2,Эвристика + LLM,True
+behind,за,Предлоги и количество,предлог,True,False,2,Эвристика + LLM,True
+teapot,заварочный чайник,Блюда,сущ.,True,False,2,Эвристика + LLM,True
+closed,замкнутый,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+to_call_out,звать,Общение,междометие,True,False,2,Эвристика + LLM,True
+winter,зима,Время,нареч.,True,False,2,Эвристика + LLM,True
+toothpaste,зубная паста,Быт,сущ.,True,False,2,Эвристика + LLM,True
+out,из,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+sorry,извини,Чувства,междометие,True,False,2,Эвристика + LLM,True
+how,как,Местоимения и вопросы,нареч.,True,False,2,Эвристика + LLM,True
+to_drip,капать,Признаки,прил.,True,False,2,Эвристика + LLM,True
+mash_potato,картофельное пюре,Еда,сущ.,True,True,2,Эвристика + Эмбеддинг,False
+sour,кислый,Еда,сущ.,True,False,2,Эвристика + LLM,True
+cranberry_juice,клюквенный сок,Еда,сущ.,True,False,2,Эвристика + LLM,True
+book_shelf,книжная полка,Мебель,сущ.,True,False,2,Эвристика + LLM,True
+when,когда,Местоимения и вопросы,нареч.,True,False,2,Эвристика + LLM,True
+it_room,комната it,Места,сущ.,True,False,2,Эвристика + LLM,True
+which,который,Местоимения и вопросы,нареч.,True,False,2,Эвристика + LLM,True
+coffee_table,кофейный столик,Мебель,сущ.,True,False,2,Эвристика + LLM,True
+snd_quack,кря-кря,Звуки,междометие,True,False,2,Эвристика + LLM,True
+to_bite,кусать,Еда,сущ.,True,False,2,Эвристика + LLM,True
+cake_slice,кусочек торта,Еда,сущ.,True,False,2,Эвристика + LLM,True
+science_room,лаборатория,Места,сущ.,True,False,2,Эвристика + LLM,True
+left_hand,левая рука,Тело,сущ.,True,True,2,Эвристика + Эмбеддинг,False
+summer,лето,Время,нареч.,True,False,2,Эвристика + LLM,True
+few,мало,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+between,между,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+shallow,мелкий,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+mini_bus,микроавтобус,Транспорт,сущ.,True,False,2,Эвристика + LLM,True
+minute,минута,Время,нареч.,True,False,2,Эвристика + LLM,True
+trash_can,мусорное ведро,Быт,сущ.,True,False,2,Эвристика + LLM,True
+we,мы,Семья,мест.,True,False,2,Эвристика + LLM,True
+on,на,Предлоги и количество,предлог,True,False,2,Эвристика + LLM,True
+to_dial,набирать,Быт,сущ.,True,False,2,Эвристика + LLM,True
+no,нет,Чувства,междометие,True,False,2,Эвристика + LLM,True
+nothing,ничего,Предлоги и количество,мест.,True,False,2,Эвристика + LLM,True
+need,нужно,Основные глаголы,глагол,True,False,2,Эвристика + LLM,True
+dining_table,обеденный стол,Мебель,сущ.,True,False,2,Эвристика + LLM,True
+oval,овальный,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True
+fire,огонь,Признаки,прил.,True,False,2,Эвристика + LLM,True
+one_hour,один час,Время,нареч.,True,True,2,Эвристика + Эмбеддинг,False
+snd_ouch,ой,Звуки,междометие,True,False,2,Эвристика + LLM,True
+operation,операция,Здоровье,сущ.,True,False,2,Эвристика + LLM,True
+spicy,острый,Еда,сущ.,True,False,2,Эвристика + LLM,True
+to_bake,печь,Действия,глагол,True,False,2,Эвристика + LLM,True
+flame,пламя,Признаки,прил.,True,False,2,Эвристика + LLM,True
+please,пожалуйста,Чувства,междометие,True,False,2,Эвристика + LLM,True
+fire_truck,пожарная машина,Транспорт,сущ.,True,False,2,Эвристика + LLM,True
+goodbye,пока,Чувства,междометие,True,False,2,Эвристика + LLM,True
+police_car,полицейская машина,Транспорт,сущ.,True,False,2,Эвристика + LLM,True
+police,полиция,Люди,сущ.,False,True,2,Эмбеддинг + LLM,True
+after,после,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+judo_belt,пояс дзюдо,Одежда,сущ.,False,True,2,Эмбеддинг + LLM,True
+hello,привет,Чувства,междометие,True,False,2,Эвристика + LLM,True
+to_taste,пробовать,Еда,сущ.,True,False,2,Эвристика + LLM,True
+rectangle,прямоугольник,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True
+to_dust,пыль,Действия,глагол,True,False,2,Эвристика + LLM,True
+pentagon,пятиугольник,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True
+cutting_board,разделочная доска,Блюда,сущ.,True,False,2,Эвристика + LLM,True
+to_vomit,рвать,Здоровье,сущ.,True,False,2,Эвристика + LLM,True
+mauve,розовато-лиловый,Цвета,прил.,True,False,2,Эвристика + LLM,True
+with,с,Предлоги и количество,предлог,True,False,2,Эвристика + LLM,True
+broken,сломанный,Признаки,прил.,True,False,2,Эвристика + LLM,True
+to_hear,слышать,Тело,сущ.,True,False,2,Эвристика + LLM,True
+salty,соленый,Еда,сущ.,True,False,2,Эвристика + LLM,True
+spaghetti_bolognaise,спагетти болоньезе,Еда,сущ.,True,False,2,Эвристика + LLM,True
+stop,стоп,Основные глаголы,глагол,True,False,2,Эвристика + LLM,True
+haircut,стрижка,Действия,глагол,True,False,2,Эвристика + LLM,True
+same,такой же,Признаки,прил.,True,False,2,Эвристика + LLM,True
+tattoo,тату,Признаки,прил.,True,False,2,Эвристика + LLM,True
+tv,телевизор,Быт,сущ.,False,True,2,Эмбеддинг + LLM,True
+nap,тихий час,Гигиена и режим,сущ.,False,True,2,Эмбеддинг + LLM,True
+toilet_paper,туалетная бумага,Быт,сущ.,True,False,2,Эвристика + LLM,True
+you,ты,Семья,мест.,True,False,2,Эвристика + LLM,True
+dark_mauve,тёмно-лиловый,Цвета,прил.,True,False,2,Эвристика + LLM,True
+tired,уставший,Чувства,прил.,True,False,2,Эвристика + LLM,True
+snd_wow,ух ты,Звуки,междометие,True,False,2,Эвристика + LLM,True
+toilet_go,хочу в туалет,Гигиена и режим,глагол,True,True,2,Эвристика + Эмбеддинг,False
+colour,цвет,Цвета,прил.,True,False,2,Эвристика + LLM,True
+teaspoon,чайная ложка,Блюда,сущ.,True,False,2,Эвристика + LLM,True
+over,через,Предлоги и количество,нареч.,True,False,2,Эвристика + LLM,True
+mend,чинить,Признаки,прил.,True,False,2,Эвристика + LLM,True
+what,что,Местоимения и вопросы,мест.,True,False,2,Эвристика + LLM,True
+hexagon,шестиугольник,Числа и формы,сущ.,True,False,2,Эвристика + LLM,True
+chocolate_chip_biscuit,шоколадное печенье,Еда,сущ.,True,True,2,Эвристика + Эмбеддинг,False
+stubble,щетина,Признаки,прил.,True,False,2,Эвристика + LLM,True
+electric_razor,электробритва,Быт,сущ.,True,False,2,Эвристика + LLM,True
+this,это,Местоимения и вопросы,мест.,True,False,2,Эвристика + LLM,True
+me,я,Семья,мест.,True,False,2,Эвристика + LLM,True
+library,библиотека,Места,сущ.,True,False,1,Эвристика,False
+to_climb_up,взбираться вверх,Действия,глагол,True,False,1,Эвристика,False
+n8,восемь,Числа и формы,прил.,True,False,1,Эвристика,False
+bow_tie,галстук-бабочка,Одежда,сущ.,True,False,1,Эвристика,False
+shape_puzzle,головоломка,Игрушки и игры,сущ.,True,False,1,Эвристика,False
+pea_soup,гороховый суп,Еда,сущ.,True,False,1,Эвристика,False
+n2,два,Числа и формы,прил.,True,False,1,Эвристика,False
+twenty,двадцать,Числа и формы,прил.,True,False,1,Эвристика,False
+ninety,девяносто,Числа и формы,прил.,True,False,1,Эвристика,False
+n9,девять,Числа и формы,прил.,True,False,1,Эвристика,False
+n10,десять,Числа и формы,прил.,True,False,1,Эвристика,False
+to_order,заказать,Общение,междометие,True,False,1,Эвристика,False
+underground_sign,знак метро,Транспорт,сущ.,False,True,1,Эмбеддинг,False
+come,идти сюда,Основные глаголы,глагол,True,False,1,Эвристика,False
+go,идти туда,Основные глаголы,глагол,True,False,1,Эвристика,False
+to_nod,кивать,Общение,междометие,True,False,1,Эвристика,False
+rocking_chair,кресло-качалка,Мебель,сущ.,True,False,1,Эвристика,False
+puppet,марионетка,Игрушки и игры,сущ.,True,False,1,Эвристика,False
+my,мой,Местоимения и вопросы,мест.,True,False,1,Эвристика,False
+carrot_soup,морковный суп,Еда,сущ.,True,False,1,Эвристика,False
+ice_cream,мороженое,Еда,сущ.,True,False,1,Эвристика,False
+bubbles,мыльные пузыри,Игрушки и игры,сущ.,True,False,1,Эвристика,False
+to_write,написать,Общение,междометие,True,False,1,Эвристика,False
+zero,ноль,Числа и формы,прил.,True,False,1,Эвристика,False
+cloudy,облачно,На улице,сущ.,True,False,1,Эвристика,False
+to_communicate,общаться,Общение,междометие,True,False,1,Эвристика,False
+he,он,Местоимения и вопросы,мест.,True,False,1,Эвристика,False
+donkey,осел,Животные,сущ.,True,False,1,Эвристика,False
+autumn,осень,Время,нареч.,True,False,1,Эвристика,False
+desk,письменный стол,Мебель,сущ.,True,False,1,Эвристика,False
+to_sign,подавать знак,Общение,междометие,True,False,1,Эвристика,False
+n5,пять,Числа и формы,прил.,True,False,1,Эвристика,False
+fifty,пятьдесят,Числа и формы,прил.,True,False,1,Эвристика,False
+n7,семь,Числа и формы,прил.,True,False,1,Эвристика,False
+skate_park,скейт-парк,На улице,сущ.,False,True,1,Эмбеддинг,False
+forty,сорок,Числа и формы,прил.,True,False,1,Эвристика,False
+to_ask,спрашивать,Общение,междометие,True,False,1,Эвристика,False
+hundred,сто,Числа и формы,прил.,True,False,1,Эвристика,False
+your,твой,Местоимения и вопросы,мест.,True,False,1,Эвристика,False
+n3,три,Числа и формы,прил.,True,False,1,Эвристика,False
+thirty,тридцать,Числа и формы,прил.,True,False,1,Эвристика,False
+thousand,тысяча,Числа и формы,прил.,True,False,1,Эвристика,False
+purple,фиолетовый,Цвета,прил.,True,False,1,Эвристика,False
+n4,четыре,Числа и формы,прил.,True,False,1,Эвристика,False
+n6,шесть,Числа и формы,прил.,True,False,1,Эвристика,False
+noisy,шумно,Признаки,прил.,True,False,1,Эвристика,False
